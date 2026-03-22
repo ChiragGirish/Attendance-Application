@@ -1,0 +1,5 @@
+Flask==2.3.3
+reportlab==4.0.7
+PyJWT==2.8.0
+Werkzeug==2.3.7
+sqlite3

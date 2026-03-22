@@ -1,0 +1,10 @@
+# Windows Service Configuration
+# To install as a service, you can use tools like:
+# - NSSM (Non-Sucking Service Manager)
+# - Windows Service Wrapper
+# - pywin32
+
+# Example NSSM command:
+# nssm install AttendanceSystem "C:\Path\To\venv\Scripts\python.exe" "C:\Path\To\app.py"
+# nssm set AttendanceSystem AppDirectory "C:\Path\To\Your\App"
+# nssm start AttendanceSystem
